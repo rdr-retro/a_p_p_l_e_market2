@@ -1,1 +1,17 @@
-name=
+marketversion=3.6.5
+package=market.ipa
+
+name=Es File Explorer
+developer=ES Global
+starts=4.0
+iconname=https://github.com/rdr-retro/Android-Market-2-Engine/blob/main/esfileexplorer.png
+screenshot1=esfileexplorerc1.png
+screenshot2=esfileexplorerc2.png
+screenshot3=esfileexplorerc3.png
+category=apps
+minios=2.2
+appversion=1.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/esfileexplorer.apk
+description=Una app que te permite Gestionar tus archivos en tu dispositivo android.
+verify=off
+type=recommended 
